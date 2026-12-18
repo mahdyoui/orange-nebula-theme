@@ -1,25 +1,29 @@
 {
   "manifest_version": 3,
-  "name": "Orange Nebula Theme",
+  "name": "Blue Cream Nebula Theme",
   "version": "1.0.0",
-  "description": "تم نارنجی و قهوه‌ای",
+  "description": "تم آبی تیره و کرم با پس‌زمینه کهکشانی",
   "theme": {
+    "images": {
+      "theme_ntp_background": "background.jpg"
+    },
     "colors": {
-      "frame": [29, 18, 12],
-      "frame_inactive": [59, 36, 24],
-      "toolbar": [43, 23, 14],
-      "tab_text": [255, 233, 214],
-      "tab_background_text": [212, 169, 135],
-      "bookmark_text": [255, 179, 107],
-      "ntp_background": [26, 15, 10],
-      "ntp_text": [255, 233, 214],
-      "ntp_link": [255, 179, 107],
-      "button_background": [255, 157, 74],
-      "omnibox_background": [48, 27, 17],
-      "omnibox_text": [255, 233, 214]
+      "frame": [12, 24, 30],
+      "frame_inactive": [22, 42, 50],
+      "toolbar": [16, 33, 40],
+      "tab_text": [255, 250, 235],
+      "tab_background_text": [164, 190, 198],
+      "bookmark_text": [250, 238, 205],
+      "ntp_background": [12, 24, 30],
+      "ntp_text": [255, 250, 235],
+      "ntp_link": [255, 225, 150],
+      "button_background": [235, 215, 170],
+      "toolbar_button_icon": [255, 248, 225],
+      "omnibox_background": [20, 41, 50],
+      "omnibox_text": [255, 250, 235]
     },
     "tints": {
-      "buttons": [0.0, 0.65, 0.85]
+      "buttons": [0.12, 0.55, 0.75]
     },
     "properties": {
       "ntp_logo_alternate": 1
