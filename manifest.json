@@ -5,8 +5,7 @@
   "description": "تم آبی تیره و کرم با پس‌زمینه کهکشانی",
   "theme": {
     "images": {
-  "theme_ntp_background": "back.png"
-}
+      "theme_ntp_background": "back.png"
     },
     "colors": {
       "frame": [12, 24, 30],
