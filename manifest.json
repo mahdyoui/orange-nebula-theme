@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Orange Nebula Theme",
+  "version": "1.0.0",
+  "description": "تم نارنجی و قهوه‌ای",
+  "theme": {
+    "colors": {
+      "frame": [29, 18, 12],
+      "frame_inactive": [59, 36, 24],
+      "toolbar": [43, 23, 14],
+      "tab_text": [255, 233, 214],
+      "tab_background_text": [212, 169, 135],
+      "bookmark_text": [255, 179, 107],
+      "ntp_background": [26, 15, 10],
+      "ntp_text": [255, 233, 214],
+      "ntp_link": [255, 179, 107],
+      "button_background": [255, 157, 74],
+      "omnibox_background": [48, 27, 17],
+      "omnibox_text": [255, 233, 214]
+    },
+    "tints": {
+      "buttons": [0.0, 0.65, 0.85]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1
+    }
+  }
+}
